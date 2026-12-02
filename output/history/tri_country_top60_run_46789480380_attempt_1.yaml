@@ -1,0 +1,599 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+proxies:
+- name: US-001 | US-HTTP 041
+  type: http
+  server: 38.247.141.135
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-128-gcm
+  name: US-002 | SHADOWSOCKS 012
+  password: shadowsocks
+  port: 443
+  server: 156.146.38.170
+  type: ss
+  udp: true
+- name: US-003 | 美国 | TROJAN | 001
+  type: trojan
+  server: 12.217.32.106
+  port: 443
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  udp: true
+  sni: a7x2a06a22.boredgamings.xyz
+- name: US-004 | 美国 | VLESS | 003
+  type: vless
+  server: 38.128.66.32
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- alterId: 0
+  cipher: auto
+  name: US-005 | VMESS 019
+  network: tcp
+  port: 1270
+  server: 162.251.61.46
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US-006 | 美国 | HYSTERIA2 | 003
+  type: hysteria2
+  server: 47.89.232.46
+  port: 8443
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: hysteria2.local
+  skip-cert-verify: true
+  udp: true
+- type: hysteria
+  name: US-007 | US-美国-IPV 002
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+  udp: true
+- cipher: aes-128-gcm
+  name: US-008 | SHADOWSOCKS 018
+  password: shadowsocks
+  port: 443
+  server: 156.146.38.168
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US-009 | VMESS 030
+  network: tcp
+  port: 1270
+  server: 162.251.60.97
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: US-010 | NL-6|1.1MB 001
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: senflarelink-node-2ott2x.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-2ott2x.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/32.0.1700.107 Safari/537.36
+    path: /flow=
+  xudp: true
+- name: US-011 | 美国 | HYSTERIA2 | 002
+  type: hysteria2
+  server: 38.76.150.108
+  port: 36712
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  sni: 'off'
+  skip-cert-verify: true
+  udp: true
+- name: US-012 | US-HTTP 019
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-128-gcm
+  name: US-013 | SHADOWSOCKS 001
+  password: shadowsocks
+  port: 443
+  server: 156.146.38.169
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US-014 | VMESS 018
+  network: tcp
+  port: 1270
+  server: 38.128.66.249
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US-015 | VLESS 006
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.168
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- name: US-016 | 美国 | HYSTERIA2 | 005
+  type: hysteria2
+  server: 3.16.50.88
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-us-004.fastervpn.world
+  skip-cert-verify: true
+  udp: true
+- name: US-017 | US-HTTP 034
+  type: http
+  server: 138.199.35.204
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-018 | 美国 | SS | 010
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: US-019 | VMESS 006
+  network: tcp
+  port: 1270
+  server: 38.64.138.187
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: US-020 | VLESS 010
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.74
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- name: IT-001 | IT-HTTP 001
+  type: http
+  server: 91.243.118.217
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- type: ss
+  name: IT-002 | IT-意大利-IPV 004
+  server: 202.50.253.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- name: IT-003 | 伊朗 001
+  server: 217.60.57.76
+  port: 8443
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  servername: glyphs.larchstatic.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- type: ss
+  name: IT-004 | IT-意大利-IPV 003
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- name: IT-005 | IT-HTTP 002
+  type: http
+  server: 109.116.41.154
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- type: ss
+  name: IT-006 | IT-意大利-IPV 002
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- type: ss
+  name: IT-007 | IT-意大利-IPV 001
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- cipher: aes-256-cfb
+  name: IT-008 | SHADOWSOCKS 001
+  password: FG5ddLsMPbV5CutE
+  port: 9050
+  server: 91.201.65.122
+  type: ss
+  udp: true
+- name: IT-009 | 意大利 | SS | 003
+  type: ss
+  server: italy.astroapps.io
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 034b5d9404b79a2df62fcb77a49cf748306765448d8b5e93
+  udp: true
+  plugin: v2ray-plugin
+  plugin-opts:
+    obfs: websocket
+    mode: websocket
+    obfs-host: italy.astroapps.io
+    host: italy.astroapps.io
+    path: /b5cba947dfef6a5494b25d76
+    tls: true
+- cipher: aes-128-gcm
+  name: JP-001 | SS-JP 001
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.241
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: JP-002 | VLESS 001
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- name: JP-003 | JP-VMESS 005
+  type: vmess
+  server: o54nquk-g06.jp06-jz-vm0.entry.fr0528.art
+  port: 28788
+  udp: true
+  uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb
+  network: tcp
+  tls: true
+  alterId: 1
+  cipher: auto
+- name: JP-004 | HYSTERIA2 004
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+- cipher: aes-128-gcm
+  name: JP-005 | SS 001
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.240
+  type: ss
+  udp: true
+- name: JP-006 | HYSTERIA2 002
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+  udp: true
+- name: JP-007 | VLESS 002
+  network: tcp
+  port: 443
+  server: 85.234.83.253
+  servername: kuruish.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: JP-008 | UN-VMESS 001
+  type: vmess
+  server: x0yghcb-g06.jp01-nn-vm0.entry.fr0528.art
+  port: 21586
+  udp: true
+  uuid: a3b5a6fc-0b92-3b66-beda-eb2a49361a21
+  network: tcp
+  tls: true
+  servername: x0yghcb-g06.jp01-nn-vm0.entry.fr0528.art
+  alterId: 1
+  cipher: auto
+  host: x0yghcb-g06.jp01-nn-vm0.entry.fr0528.art
+- cipher: aes-128-gcm
+  name: JP-009 | SS-JP 002
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.204
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP-010 | VLESS 003
+  network: tcp
+  port: 46935
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  server: jp.075661.xyz
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+- cipher: aes-256-gcm
+  name: JP-011 | SHADOWSOCKS 003
+  password: '123456'
+  port: 5555
+  server: 47.91.18.202
+  type: ss
+  udp: true
+- name: JP-012 | 日本 | SS | 008
+  type: ss
+  server: 8.216.8.0
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP-013 | 日本 | SS | 003
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-014 | SHADOWSOCKS 005
+  password: '123456'
+  port: 5555
+  server: 8.216.18.173
+  type: ss
+  udp: true
+- name: JP-015 | 日本 | SS | 023
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-016 | SHADOWSOCKS 023
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+  udp: true
+- name: JP-017 | 日本 | SS | 002
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-018 | SHADOWSOCKS 011
+  password: '123456'
+  port: 5555
+  server: 8.209.249.205
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-019 | SHADOWSOCKS 019
+  password: '123456'
+  port: 5555
+  server: 8.216.4.158
+  type: ss
+  udp: true
+- name: JP-020 | 日本 | SS | 016
+  type: ss
+  server: 47.74.0.207
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+proxy-groups:
+- name: 美国优选20
+  type: select
+  proxies: &id001
+  - US-001 | US-HTTP 041
+  - US-002 | SHADOWSOCKS 012
+  - US-003 | 美国 | TROJAN | 001
+  - US-004 | 美国 | VLESS | 003
+  - US-005 | VMESS 019
+  - US-006 | 美国 | HYSTERIA2 | 003
+  - US-007 | US-美国-IPV 002
+  - US-008 | SHADOWSOCKS 018
+  - US-009 | VMESS 030
+  - US-010 | NL-6|1.1MB 001
+  - US-011 | 美国 | HYSTERIA2 | 002
+  - US-012 | US-HTTP 019
+  - US-013 | SHADOWSOCKS 001
+  - US-014 | VMESS 018
+  - US-015 | VLESS 006
+  - US-016 | 美国 | HYSTERIA2 | 005
+  - US-017 | US-HTTP 034
+  - US-018 | 美国 | SS | 010
+  - US-019 | VMESS 006
+  - US-020 | VLESS 010
+- name: 美国自动测速
+  type: url-test
+  proxies: *id001
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
+- name: 意大利优选9
+  type: select
+  proxies: &id002
+  - IT-001 | IT-HTTP 001
+  - IT-002 | IT-意大利-IPV 004
+  - IT-003 | 伊朗 001
+  - IT-004 | IT-意大利-IPV 003
+  - IT-005 | IT-HTTP 002
+  - IT-006 | IT-意大利-IPV 002
+  - IT-007 | IT-意大利-IPV 001
+  - IT-008 | SHADOWSOCKS 001
+  - IT-009 | 意大利 | SS | 003
+- name: 意大利自动测速
+  type: url-test
+  proxies: *id002
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
+- name: 日本优选20
+  type: select
+  proxies: &id003
+  - JP-001 | SS-JP 001
+  - JP-002 | VLESS 001
+  - JP-003 | JP-VMESS 005
+  - JP-004 | HYSTERIA2 004
+  - JP-005 | SS 001
+  - JP-006 | HYSTERIA2 002
+  - JP-007 | VLESS 002
+  - JP-008 | UN-VMESS 001
+  - JP-009 | SS-JP 002
+  - JP-010 | VLESS 003
+  - JP-011 | SHADOWSOCKS 003
+  - JP-012 | 日本 | SS | 008
+  - JP-013 | 日本 | SS | 003
+  - JP-014 | SHADOWSOCKS 005
+  - JP-015 | 日本 | SS | 023
+  - JP-016 | SHADOWSOCKS 023
+  - JP-017 | 日本 | SS | 002
+  - JP-018 | SHADOWSOCKS 011
+  - JP-019 | SHADOWSOCKS 019
+  - JP-020 | 日本 | SS | 016
+- name: 日本自动测速
+  type: url-test
+  proxies: *id003
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
+- name: 三国优选49
+  type: select
+  proxies: &id004
+  - US-001 | US-HTTP 041
+  - US-002 | SHADOWSOCKS 012
+  - US-003 | 美国 | TROJAN | 001
+  - US-004 | 美国 | VLESS | 003
+  - US-005 | VMESS 019
+  - US-006 | 美国 | HYSTERIA2 | 003
+  - US-007 | US-美国-IPV 002
+  - US-008 | SHADOWSOCKS 018
+  - US-009 | VMESS 030
+  - US-010 | NL-6|1.1MB 001
+  - US-011 | 美国 | HYSTERIA2 | 002
+  - US-012 | US-HTTP 019
+  - US-013 | SHADOWSOCKS 001
+  - US-014 | VMESS 018
+  - US-015 | VLESS 006
+  - US-016 | 美国 | HYSTERIA2 | 005
+  - US-017 | US-HTTP 034
+  - US-018 | 美国 | SS | 010
+  - US-019 | VMESS 006
+  - US-020 | VLESS 010
+  - IT-001 | IT-HTTP 001
+  - IT-002 | IT-意大利-IPV 004
+  - IT-003 | 伊朗 001
+  - IT-004 | IT-意大利-IPV 003
+  - IT-005 | IT-HTTP 002
+  - IT-006 | IT-意大利-IPV 002
+  - IT-007 | IT-意大利-IPV 001
+  - IT-008 | SHADOWSOCKS 001
+  - IT-009 | 意大利 | SS | 003
+  - JP-001 | SS-JP 001
+  - JP-002 | VLESS 001
+  - JP-003 | JP-VMESS 005
+  - JP-004 | HYSTERIA2 004
+  - JP-005 | SS 001
+  - JP-006 | HYSTERIA2 002
+  - JP-007 | VLESS 002
+  - JP-008 | UN-VMESS 001
+  - JP-009 | SS-JP 002
+  - JP-010 | VLESS 003
+  - JP-011 | SHADOWSOCKS 003
+  - JP-012 | 日本 | SS | 008
+  - JP-013 | 日本 | SS | 003
+  - JP-014 | SHADOWSOCKS 005
+  - JP-015 | 日本 | SS | 023
+  - JP-016 | SHADOWSOCKS 023
+  - JP-017 | 日本 | SS | 002
+  - JP-018 | SHADOWSOCKS 011
+  - JP-019 | SHADOWSOCKS 019
+  - JP-020 | 日本 | SS | 016
+- name: 三国自动测速
+  type: url-test
+  proxies: *id004
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
+rules:
+- MATCH,三国优选49
