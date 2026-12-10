@@ -1,0 +1,906 @@
+{
+  "created_utc": "2026-12-10T07:42:46.811882+00:00",
+  "runner": "GitHub Actions ubuntu-latest",
+  "sources": [
+    "Telegram",
+    "Yandex Search",
+    "GitHub Code/Issues",
+    "Pawdroid/Free-servers",
+    "Au1rxx/free-vpn-subscriptions (US/IT/JP shards, re-verified)",
+    "mfuu/FreeProxies",
+    "share-daily/node",
+    "735754647/Free-Nodes",
+    "nodesradar/nodesradar-en"
+  ],
+  "raw_candidates": 3053,
+  "parsed_supported": 1550,
+  "alive": 924,
+  "egress_country_confirmed": 511,
+  "country_egress_confirmed": {
+    "US": 214,
+    "IT": 4,
+    "JP": 48
+  },
+  "country_targets": {
+    "US": 20,
+    "IT": 20,
+    "JP": 20
+  },
+  "speed_measured": 242,
+  "final_count": 43,
+  "target_count": 60,
+  "protocol_counts": {
+    "parsed_unique": {
+      "anytls": 10,
+      "http": 451,
+      "hysteria": 1,
+      "hysteria2": 186,
+      "ss": 280,
+      "trojan": 28,
+      "vless": 466,
+      "vmess": 128
+    },
+    "alive": {
+      "anytls": 10,
+      "http": 372,
+      "hysteria": 1,
+      "hysteria2": 73,
+      "ss": 266,
+      "trojan": 3,
+      "vless": 106,
+      "vmess": 93
+    },
+    "target_countries": {
+      "US": {
+        "anytls": 2,
+        "http": 58,
+        "hysteria2": 17,
+        "ss": 54,
+        "trojan": 1,
+        "vless": 21,
+        "vmess": 61
+      },
+      "IT": {
+        "http": 2,
+        "ss": 2
+      },
+      "JP": {
+        "hysteria2": 2,
+        "ss": 36,
+        "vless": 10
+      }
+    },
+    "speed_measured": {
+      "anytls": 1,
+      "http": 60,
+      "hysteria2": 19,
+      "ss": 70,
+      "trojan": 1,
+      "vless": 31,
+      "vmess": 60
+    },
+    "after_dedup": {
+      "anytls": 1,
+      "http": 38,
+      "hysteria2": 12,
+      "ss": 64,
+      "trojan": 1,
+      "vless": 27,
+      "vmess": 41
+    },
+    "export_config_validated": {
+      "anytls": 1,
+      "http": 36,
+      "hysteria2": 12,
+      "ss": 62,
+      "trojan": 1,
+      "vless": 27,
+      "vmess": 41
+    },
+    "final": {
+      "anytls": 1,
+      "http": 5,
+      "hysteria2": 5,
+      "ss": 14,
+      "trojan": 1,
+      "vless": 13,
+      "vmess": 4
+    }
+  },
+  "stage_counts": {
+    "parsed_unique": 1550,
+    "alive": 924,
+    "country_confirmed": 511,
+    "speed_measured": 242,
+    "after_dedup": 184,
+    "export_config_validated": 180,
+    "final": 43
+  },
+  "notes": [
+    "Country is checked through each proxy's actual egress connection, not the node label or origin server IP.",
+    "Cloud runner measurements are not the user's phone-network measurements.",
+    "Download speed uses two 512 KiB Cloudflare test downloads per confirmed target-country node.",
+    "The final file retains every validated node up to 20 per country; partial results are still published."
+  ],
+  "public_feed_stats": {
+    "pawdroid_uris": 5,
+    "au1rxx_proxies": 724,
+    "ermao_proxies": 330,
+    "ermao_uris": 0,
+    "au1rxx_it_proxies": 12,
+    "au1rxx_jp_proxies": 157,
+    "mfuu_freeproxies": 0,
+    "share_daily_nodes": 1039,
+    "free_nodes_735754647": 175,
+    "nodesradar": 500
+  },
+  "collected_sites": 9,
+  "collected_site_names": [
+    "crawled-nodes",
+    "public-pawdroid",
+    "public-ermao-clash-mi-tested",
+    "public-au1rxx-us-shard",
+    "public-au1rxx-it-shard",
+    "public-au1rxx-jp-shard",
+    "public-share_daily_nodes",
+    "public-free_nodes_735754647",
+    "public-nodesradar"
+  ],
+  "sites_by_source": {
+    "TEMPORARY": 1,
+    "PUBLIC_FEED": 8
+  },
+  "created_tasks": 9,
+  "task_names": [
+    "crawled-nodes",
+    "public-pawdroid",
+    "public-ermao-clash-mi-tested",
+    "public-au1rxx-us-shard",
+    "public-au1rxx-it-shard",
+    "public-au1rxx-jp-shard",
+    "public-share_daily_nodes",
+    "public-free_nodes_735754647",
+    "public-nodesradar"
+  ],
+  "task_input_counts": [
+    {
+      "name": "crawled-nodes",
+      "subscriptions": 0,
+      "uris": 466,
+      "proxies": 0
+    },
+    {
+      "name": "public-pawdroid",
+      "subscriptions": 0,
+      "uris": 5,
+      "proxies": 0
+    },
+    {
+      "name": "public-ermao-clash-mi-tested",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 330
+    },
+    {
+      "name": "public-au1rxx-us-shard",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 724
+    },
+    {
+      "name": "public-au1rxx-it-shard",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 12
+    },
+    {
+      "name": "public-au1rxx-jp-shard",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 157
+    },
+    {
+      "name": "public-share_daily_nodes",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 1039
+    },
+    {
+      "name": "public-free_nodes_735754647",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 175
+    },
+    {
+      "name": "public-nodesradar",
+      "subscriptions": 0,
+      "uris": 0,
+      "proxies": 500
+    }
+  ],
+  "task_parse_counts": [
+    {
+      "task_id": 1,
+      "parsed": 194,
+      "protocols": {
+        "hysteria2": 9,
+        "trojan": 14,
+        "vless": 171
+      }
+    },
+    {
+      "task_id": 2,
+      "parsed": 5,
+      "protocols": {
+        "ss": 3,
+        "trojan": 1,
+        "vless": 1
+      }
+    },
+    {
+      "task_id": 3,
+      "parsed": 330,
+      "protocols": {
+        "anytls": 8,
+        "http": 26,
+        "hysteria": 1,
+        "hysteria2": 67,
+        "ss": 74,
+        "trojan": 13,
+        "vless": 130,
+        "vmess": 11
+      }
+    },
+    {
+      "task_id": 4,
+      "parsed": 655,
+      "protocols": {
+        "hysteria2": 22,
+        "ss": 57,
+        "trojan": 2,
+        "vless": 205,
+        "vmess": 369
+      }
+    },
+    {
+      "task_id": 5,
+      "parsed": 12,
+      "protocols": {
+        "ss": 12
+      }
+    },
+    {
+      "task_id": 6,
+      "parsed": 148,
+      "protocols": {
+        "hysteria2": 9,
+        "ss": 42,
+        "vless": 89,
+        "vmess": 8
+      }
+    },
+    {
+      "task_id": 7,
+      "parsed": 1039,
+      "protocols": {
+        "anytls": 25,
+        "http": 894,
+        "ss": 106,
+        "vless": 14
+      }
+    },
+    {
+      "task_id": 8,
+      "parsed": 170,
+      "protocols": {
+        "ss": 26,
+        "trojan": 5,
+        "vless": 136,
+        "vmess": 3
+      }
+    },
+    {
+      "task_id": 9,
+      "parsed": 500,
+      "protocols": {
+        "hysteria2": 104,
+        "ss": 213,
+        "vless": 5,
+        "vmess": 178
+      }
+    }
+  ],
+  "parsed_all_by_type": {
+    "anytls": 33,
+    "http": 920,
+    "hysteria": 1,
+    "hysteria2": 211,
+    "ss": 533,
+    "trojan": 35,
+    "vless": 751,
+    "vmess": 569
+  },
+  "parse_rejections": {
+    "not_dict": 0,
+    "unsupported_type": 0,
+    "missing_server": 0,
+    "missing_port": 0
+  },
+  "parsed_supported_by_type": {
+    "anytls": 33,
+    "http": 920,
+    "hysteria": 1,
+    "hysteria2": 211,
+    "ss": 533,
+    "trojan": 35,
+    "vless": 751,
+    "vmess": 569
+  },
+  "geo_protocol_counts": {
+    "country_confirmed_by_type": {
+      "anytls": 5,
+      "http": 208,
+      "hysteria": 1,
+      "hysteria2": 39,
+      "ss": 137,
+      "trojan": 1,
+      "vless": 52,
+      "vmess": 68
+    },
+    "target_country_protocol_counts": {
+      "US": {
+        "hysteria2": 17,
+        "vless": 21,
+        "anytls": 2,
+        "ss": 54,
+        "vmess": 61,
+        "trojan": 1,
+        "http": 58
+      },
+      "JP": {
+        "ss": 36,
+        "vless": 10,
+        "hysteria2": 2
+      },
+      "IT": {
+        "http": 2,
+        "ss": 2
+      }
+    }
+  },
+  "geoip_method": "At least two independent online APIs must agree on country and exact egress IP",
+  "speed_measured_by_country": {
+    "US": 202,
+    "IT": 4,
+    "JP": 36
+  },
+  "unique_server_endpoints_after_dedup": 184,
+  "unique_egress_ips_after_dedup": 184,
+  "exported_config_validation": {
+    "tested_by_protocol": {
+      "anytls": 1,
+      "http": 38,
+      "hysteria2": 12,
+      "ss": 64,
+      "trojan": 1,
+      "vless": 27,
+      "vmess": 41
+    },
+    "passed_by_protocol": {
+      "anytls": 1,
+      "http": 36,
+      "hysteria2": 12,
+      "ss": 62,
+      "trojan": 1,
+      "vless": 27,
+      "vmess": 41
+    },
+    "rejected_by_protocol": {
+      "http": 2,
+      "ss": 2
+    }
+  },
+  "country_selection": {
+    "US": {
+      "available": 144,
+      "selected": 20,
+      "protocol_quota": {
+        "http": 3,
+        "ss": 4,
+        "trojan": 1,
+        "vless": 4,
+        "vmess": 4,
+        "hysteria2": 3,
+        "anytls": 1
+      },
+      "protocol_counts": {
+        "anytls": 1,
+        "http": 3,
+        "hysteria2": 3,
+        "ss": 4,
+        "trojan": 1,
+        "vless": 4,
+        "vmess": 4
+      }
+    },
+    "IT": {
+      "available": 3,
+      "selected": 3,
+      "protocol_quota": {
+        "http": 2,
+        "ss": 1
+      },
+      "protocol_counts": {
+        "http": 2,
+        "ss": 1
+      }
+    },
+    "JP": {
+      "available": 33,
+      "selected": 20,
+      "protocol_quota": {
+        "ss": 9,
+        "vless": 9,
+        "hysteria2": 2
+      },
+      "protocol_counts": {
+        "hysteria2": 2,
+        "ss": 9,
+        "vless": 9
+      }
+    }
+  },
+  "protocols_available_after_export_validation": {
+    "anytls": 1,
+    "http": 36,
+    "hysteria2": 12,
+    "ss": 62,
+    "trojan": 1,
+    "vless": 27,
+    "vmess": 41
+  },
+  "final_yaml_syntax_check": {
+    "passed": true,
+    "detail": "time=\"2026-12-10T08:10:59.195150922Z\" level=info msg=\"Start initial configuration in progress\"\ntime=\"2026-12-10T08:10:59.208377516Z\" level=info msg=\"Geodata Loader mode: memconservative\"\ntime=\"2026-12-10T08:10:59.208397563Z\" level=info msg=\"Geosite Matcher implementation: succinct\"\ntime=\"2026-12-10T08:10:59.208438119Z\" level=info msg=\"Initial configuration complete, total time: 13ms\"\nconfiguration file /home/runner/work/aggregator/aggregator/clash/tri_country_top60_final_validation.yaml test is successful\n"
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "US-001 | US-HTTP 029",
+      "type": "http",
+      "latency_ms": 238.5,
+      "download_mbps": 11.75,
+      "stability_score": 0.985,
+      "score": 0.49684,
+      "country": "US"
+    },
+    {
+      "rank": 2,
+      "name": "US-002 | SHADOWSOCKS 019",
+      "type": "ss",
+      "latency_ms": 220.0,
+      "download_mbps": 15.27,
+      "stability_score": 0.994,
+      "score": 0.5315,
+      "country": "US"
+    },
+    {
+      "rank": 3,
+      "name": "US-003 | TROJAN 001",
+      "type": "trojan",
+      "latency_ms": 410.9,
+      "download_mbps": 2.3,
+      "stability_score": 0.981,
+      "score": 0.3102,
+      "country": "US"
+    },
+    {
+      "rank": 4,
+      "name": "US-004 | VLESS 018",
+      "type": "vless",
+      "latency_ms": 235.5,
+      "download_mbps": 10.62,
+      "stability_score": 1.0,
+      "score": 0.49011,
+      "country": "US"
+    },
+    {
+      "rank": 5,
+      "name": "US-005 | VMESS 032",
+      "type": "vmess",
+      "latency_ms": 218.8,
+      "download_mbps": 15.17,
+      "stability_score": 0.996,
+      "score": 0.53168,
+      "country": "US"
+    },
+    {
+      "rank": 6,
+      "name": "US-006 | HYSTERIA2 001",
+      "type": "hysteria2",
+      "latency_ms": 287.0,
+      "download_mbps": 9.07,
+      "stability_score": 0.989,
+      "score": 0.45487,
+      "country": "US"
+    },
+    {
+      "rank": 7,
+      "name": "US-007 | US-ANYTLS 001",
+      "type": "anytls",
+      "latency_ms": 2885.2,
+      "download_mbps": 0.2,
+      "stability_score": 0.706,
+      "score": 0.12899,
+      "country": "US"
+    },
+    {
+      "rank": 8,
+      "name": "US-008 | VMESS 014",
+      "type": "vmess",
+      "latency_ms": 217.4,
+      "download_mbps": 15.03,
+      "stability_score": 0.994,
+      "score": 0.53105,
+      "country": "US"
+    },
+    {
+      "rank": 9,
+      "name": "US-009 | UNITED STATES 011",
+      "type": "ss",
+      "latency_ms": 219.2,
+      "download_mbps": 13.96,
+      "stability_score": 0.995,
+      "score": 0.52327,
+      "country": "US"
+    },
+    {
+      "rank": 10,
+      "name": "US-010 | VLESS 013",
+      "type": "vless",
+      "latency_ms": 236.3,
+      "download_mbps": 10.69,
+      "stability_score": 0.995,
+      "score": 0.4897,
+      "country": "US"
+    },
+    {
+      "rank": 11,
+      "name": "US-011 | US-HTTP 020",
+      "type": "http",
+      "latency_ms": 278.3,
+      "download_mbps": 8.39,
+      "stability_score": 0.994,
+      "score": 0.45059,
+      "country": "US"
+    },
+    {
+      "rank": 12,
+      "name": "US-012 | UNITED STATES 008",
+      "type": "hysteria2",
+      "latency_ms": 342.5,
+      "download_mbps": 8.14,
+      "stability_score": 0.999,
+      "score": 0.43099,
+      "country": "US"
+    },
+    {
+      "rank": 13,
+      "name": "US-013 | VMESS 017",
+      "type": "vmess",
+      "latency_ms": 217.6,
+      "download_mbps": 14.67,
+      "stability_score": 0.991,
+      "score": 0.52821,
+      "country": "US"
+    },
+    {
+      "rank": 14,
+      "name": "US-014 | SHADOWSOCKS 007",
+      "type": "ss",
+      "latency_ms": 218.3,
+      "download_mbps": 11.12,
+      "stability_score": 0.989,
+      "score": 0.50045,
+      "country": "US"
+    },
+    {
+      "rank": 15,
+      "name": "US-015 | VLESS 011",
+      "type": "vless",
+      "latency_ms": 248.4,
+      "download_mbps": 10.88,
+      "stability_score": 0.967,
+      "score": 0.48266,
+      "country": "US"
+    },
+    {
+      "rank": 16,
+      "name": "US-016 | US-HTTP 031",
+      "type": "http",
+      "latency_ms": 317.1,
+      "download_mbps": 8.15,
+      "stability_score": 0.995,
+      "score": 0.4367,
+      "country": "US"
+    },
+    {
+      "rank": 17,
+      "name": "US-017 | HYSTERIA2 003",
+      "type": "hysteria2",
+      "latency_ms": 352.7,
+      "download_mbps": 8.57,
+      "stability_score": 0.973,
+      "score": 0.42996,
+      "country": "US"
+    },
+    {
+      "rank": 18,
+      "name": "US-018 | VMESS 018",
+      "type": "vmess",
+      "latency_ms": 234.0,
+      "download_mbps": 12.07,
+      "stability_score": 0.992,
+      "score": 0.5023,
+      "country": "US"
+    },
+    {
+      "rank": 19,
+      "name": "US-019 | SHADOWSOCKS 028",
+      "type": "ss",
+      "latency_ms": 233.1,
+      "download_mbps": 11.66,
+      "stability_score": 1.0,
+      "score": 0.50031,
+      "country": "US"
+    },
+    {
+      "rank": 20,
+      "name": "US-020 | VLESS 001",
+      "type": "vless",
+      "latency_ms": 310.3,
+      "download_mbps": 10.37,
+      "stability_score": 0.988,
+      "score": 0.46148,
+      "country": "US"
+    },
+    {
+      "rank": 1,
+      "name": "IT-001 | IT-HTTP 002",
+      "type": "http",
+      "latency_ms": 835.3,
+      "download_mbps": 3.06,
+      "stability_score": 0.99,
+      "score": 0.29042,
+      "country": "IT"
+    },
+    {
+      "rank": 2,
+      "name": "IT-002 | ITALY 002",
+      "type": "ss",
+      "latency_ms": 485.6,
+      "download_mbps": 3.71,
+      "stability_score": 0.982,
+      "score": 0.3323,
+      "country": "IT"
+    },
+    {
+      "rank": 3,
+      "name": "IT-003 | IT-HTTP 001",
+      "type": "http",
+      "latency_ms": 1453.4,
+      "download_mbps": 2.28,
+      "stability_score": 0.874,
+      "score": 0.23428,
+      "country": "IT"
+    },
+    {
+      "rank": 1,
+      "name": "JP-001 | JP-SS 001",
+      "type": "ss",
+      "latency_ms": 517.3,
+      "download_mbps": 3.16,
+      "stability_score": 0.999,
+      "score": 0.31875,
+      "country": "JP"
+    },
+    {
+      "rank": 2,
+      "name": "JP-002 | VLESS 008",
+      "type": "vless",
+      "latency_ms": 631.1,
+      "download_mbps": 3.0,
+      "stability_score": 0.999,
+      "score": 0.30371,
+      "country": "JP"
+    },
+    {
+      "rank": 3,
+      "name": "JP-003 | HYSTERIA2 001",
+      "type": "hysteria2",
+      "latency_ms": 534.4,
+      "download_mbps": 4.1,
+      "stability_score": 0.907,
+      "score": 0.32315,
+      "country": "JP"
+    },
+    {
+      "rank": 4,
+      "name": "JP-004 | SHADOWSOCKS 029",
+      "type": "ss",
+      "latency_ms": 518.5,
+      "download_mbps": 3.21,
+      "stability_score": 0.991,
+      "score": 0.31849,
+      "country": "JP"
+    },
+    {
+      "rank": 5,
+      "name": "JP-005 | VLESS 007",
+      "type": "vless",
+      "latency_ms": 632.3,
+      "download_mbps": 2.86,
+      "stability_score": 0.995,
+      "score": 0.29958,
+      "country": "JP"
+    },
+    {
+      "rank": 6,
+      "name": "JP-006 | HYSTERIA2 002",
+      "type": "hysteria2",
+      "latency_ms": 533.0,
+      "download_mbps": 1.38,
+      "stability_score": 0.569,
+      "score": 0.20494,
+      "country": "JP"
+    },
+    {
+      "rank": 7,
+      "name": "JP-007 | SHADOWSOCKS 012",
+      "type": "ss",
+      "latency_ms": 517.8,
+      "download_mbps": 3.13,
+      "stability_score": 0.994,
+      "score": 0.31737,
+      "country": "JP"
+    },
+    {
+      "rank": 8,
+      "name": "JP-008 | VLESS 002",
+      "type": "vless",
+      "latency_ms": 627.2,
+      "download_mbps": 2.9,
+      "stability_score": 0.984,
+      "score": 0.2995,
+      "country": "JP"
+    },
+    {
+      "rank": 9,
+      "name": "JP-009 | SHADOWSOCKS 001",
+      "type": "ss",
+      "latency_ms": 517.5,
+      "download_mbps": 3.12,
+      "stability_score": 0.995,
+      "score": 0.31732,
+      "country": "JP"
+    },
+    {
+      "rank": 10,
+      "name": "JP-010 | VLESS 009",
+      "type": "vless",
+      "latency_ms": 651.0,
+      "download_mbps": 2.81,
+      "stability_score": 0.996,
+      "score": 0.29709,
+      "country": "JP"
+    },
+    {
+      "rank": 11,
+      "name": "JP-011 | SHADOWSOCKS 023",
+      "type": "ss",
+      "latency_ms": 524.6,
+      "download_mbps": 3.14,
+      "stability_score": 0.991,
+      "score": 0.31635,
+      "country": "JP"
+    },
+    {
+      "rank": 12,
+      "name": "JP-012 | VLESS 006",
+      "type": "vless",
+      "latency_ms": 631.9,
+      "download_mbps": 2.76,
+      "stability_score": 0.993,
+      "score": 0.2969,
+      "country": "JP"
+    },
+    {
+      "rank": 13,
+      "name": "JP-013 | SHADOWSOCKS 003",
+      "type": "ss",
+      "latency_ms": 530.8,
+      "download_mbps": 3.18,
+      "stability_score": 0.988,
+      "score": 0.31593,
+      "country": "JP"
+    },
+    {
+      "rank": 14,
+      "name": "JP-014 | VLESS 004",
+      "type": "vless",
+      "latency_ms": 634.3,
+      "download_mbps": 2.75,
+      "stability_score": 0.99,
+      "score": 0.29609,
+      "country": "JP"
+    },
+    {
+      "rank": 15,
+      "name": "JP-015 | SHADOWSOCKS 008",
+      "type": "ss",
+      "latency_ms": 523.0,
+      "download_mbps": 3.08,
+      "stability_score": 0.988,
+      "score": 0.31462,
+      "country": "JP"
+    },
+    {
+      "rank": 16,
+      "name": "JP-016 | VLESS 005",
+      "type": "vless",
+      "latency_ms": 629.1,
+      "download_mbps": 2.7,
+      "stability_score": 0.995,
+      "score": 0.29607,
+      "country": "JP"
+    },
+    {
+      "rank": 17,
+      "name": "JP-017 | SHADOWSOCKS 018",
+      "type": "ss",
+      "latency_ms": 520.5,
+      "download_mbps": 2.97,
+      "stability_score": 0.995,
+      "score": 0.3135,
+      "country": "JP"
+    },
+    {
+      "rank": 18,
+      "name": "JP-018 | VLESS 010",
+      "type": "vless",
+      "latency_ms": 530.2,
+      "download_mbps": 3.08,
+      "stability_score": 0.645,
+      "score": 0.26245,
+      "country": "JP"
+    },
+    {
+      "rank": 19,
+      "name": "JP-019 | SHADOWSOCKS 010",
+      "type": "ss",
+      "latency_ms": 527.8,
+      "download_mbps": 2.95,
+      "stability_score": 0.99,
+      "score": 0.31126,
+      "country": "JP"
+    },
+    {
+      "rank": 20,
+      "name": "JP-020 | VLESS 003",
+      "type": "vless",
+      "latency_ms": 824.2,
+      "download_mbps": 0.54,
+      "stability_score": 0.869,
+      "score": 0.19962,
+      "country": "JP"
+    }
+  ],
+  "country_final_counts": {
+    "US": 20,
+    "IT": 3,
+    "JP": 20
+  },
+  "status": "success",
+  "note": "Partial result: saved all 43 validated nodes; target was 60.",
+  "test_limits": "Latency is the median of up to three HTTPS 204 requests. Download speed is the median of up to two 512 KiB Cloudflare downloads. These are GitHub runner results, not handset results."
+}
